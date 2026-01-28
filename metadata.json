@@ -1,0 +1,8 @@
+
+{
+  "name": "The Old Cookstove | Southern Home Cooking | Danville, AL",
+  "description": "Authentic Southern buffet and homemade pies in Danville, Alabama. Experience the warmth of home-style cooking at The Old Cookstove.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
